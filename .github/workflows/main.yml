@@ -1,0 +1,22 @@
+      - name: Duc Theng Gaming Premium Access
+        run: |
+          Write-Host "`n=========================================================="
+          Write-Host "👑 RDP CONNECTION INFO | By : Duc Theng Gaming 👑"
+          Write-Host "=========================================================="
+          
+          Write-Host "🚀 Tài Khoản Premium Đã Kích Hoạt (Duc Theng Gaming RDP)"
+          Write-Host "----------------------------------------------------------"
+          
+          # Tên người dùng mới
+          Write-Host "   📌 Địa Chỉ IP (Tailscale): $env:TAILSCALE_IP"
+          Write-Host "   👤 Tên Đăng Nhập (Username): DucThangGaming" 
+          Write-Host "   🔑 Mật Khẩu (Password): $(echo $env:RDP_CREDS)"
+          
+          Write-Host "----------------------------------------------------------"
+          Write-Host "💡 Lưu ý: Hãy kết nối ngay. Runner sẽ tự động tắt sau 6 giờ."
+          
+          # Giữ runner hoạt động
+          while ($true) {
+              Write-Host "[$(Get-Date)] RDP Active - Press Ctrl+C in workflow to terminate."
+              Start-Sleep -Seconds 300
+          }
